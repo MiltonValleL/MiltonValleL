@@ -1,12 +1,13 @@
+<!-- MODERN AI ENGINEER | Variant B | Keep the assets/ directory beside this README. -->
 <!-- PROFILE HEADER | Update the text and links here when needed. -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:2563EB&amp;height=190&amp;section=header&amp;text=Milton%20Valle%20Lora&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Machine%20Learning%20and%20AI%20Engineering&amp;descSize=19&amp;descAlignY=62" alt="Milton Valle Lora — Machine Learning and AI Engineering" width="100%" />
+  <img src="./assets/modern-ai-banner.svg" alt="Milton Valle Lora — Machine Learning and AI Engineering" width="100%" />
   <h1>Electrical Engineer | Machine Learning &amp; AI Engineering</h1>
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=3500&amp;pause=1300&amp;color=2684C7&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=600&amp;lines=Machine+Learning+Engineering;AI+Engineering+and+Agentic+AI;From+Engineering+Problems+to+Intelligent+Systems" alt="Machine Learning Engineering, AI Engineering and Agentic AI" /></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=3500&amp;pause=1300&amp;color=9274D9&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=600&amp;lines=Machine+Learning+Engineering;AI+Engineering+and+Agentic+AI;From+Engineering+Problems+to+Intelligent+Systems" alt="Machine Learning Engineering, AI Engineering and Agentic AI" /></a>
   <p>Based in Bolivia 🇧🇴 · Open to remote opportunities</p>
   <a href="https://linkedin.com/in/miltonvallelora"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://youtube.com/@DataScienceByDoing"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
-  <a href="mailto:vallemilton@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="mailto:vallemilton@gmail.com"><img src="https://img.shields.io/badge/Email-443760?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </div>
 
 <br>
@@ -39,7 +40,6 @@ The XGBoost model reports an MAE of 0.0483 s. These are experimental results fro
 
 `Python` · `Pandas` · `Scikit-learn` · `XGBoost` · `PyTorch`
 
-
 ### [Regression & Forecasting](https://github.com/MiltonValleL/regression-and-forecasting)
 
 A learning-oriented repository focused on regression, forecasting, statistical foundations, and predictive modeling.
@@ -71,36 +71,36 @@ These are my current development priorities, not a claim of production-level exp
 
 **Programming & development**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Python](https://img.shields.io/badge/Python-403556?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-403556?style=flat-square)
+![Git](https://img.shields.io/badge/Git-403556?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-403556?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-403556?style=flat-square&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-403556?style=flat-square)
 
 **Data science & analytics**
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-334155?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4470B1?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-453D67?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-453D67?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-453D67?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-453D67?style=flat-square)
 
 **Machine learning & deep learning — project experience and ongoing learning**
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-334155?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-59418A?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-59418A?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-59418A?style=flat-square&logo=pytorch&logoColor=white)
 
 **AI engineering & automation — currently developing**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-181717?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-7046A8?style=flat-square&logo=n8n&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-7046A8?style=flat-square)
 
 **Infrastructure & development environment**
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-39435A?style=flat-square&logo=ubuntu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-39435A?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-39435A?style=flat-square&logo=docker&logoColor=white)
 
 <!-- Add API providers, agent frameworks and MLOps tools only after practical use. -->
 
@@ -147,20 +147,8 @@ My local development environment supports GPU-accelerated experimentation and co
 
 <!-- Optional third-party widgets. If a service is unavailable, remove its link or replace it with a locally generated SVG. -->
 <div align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=MiltonValleL&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0F172A&amp;title_color=60A5FA&amp;text_color=E2E8F0&amp;icon_color=22D3EE&amp;custom_title=Milton%20Valle%20Lora%27s%20GitHub%20Stats"
-      alt="GitHub public repository statistics"
-      width="48%"
-    />
-  </a>
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img
-      src="https://streak-stats.demolab.com?user=MiltonValleL&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0F172A"
-      alt="GitHub contribution streak statistics"
-      width="48%"
-    />
-  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=MiltonValleL&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=171527&amp;title_color=C4B5FD&amp;text_color=F1EDF9&amp;icon_color=A78BFA&amp;custom_title=Milton%20Valle%20Lora%27s%20GitHub%20Stats" alt="GitHub public repository statistics" width="48%" /></a>
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=MiltonValleL&amp;theme=dark&amp;hide_border=true&amp;background=171527&amp;stroke=51466A&amp;ring=A78BFA&amp;fire=C4B5FD&amp;currStreakNum=F1EDF9&amp;currStreakLabel=C4B5FD&amp;sideNums=C4B5FD&amp;sideLabels=F1EDF9&amp;dates=B0A6C5" alt="GitHub contribution streak statistics" width="48%" /></a>
 </div>
 
 <p align="center"><sub>Activity metrics reflect GitHub contributions, not engineering proficiency.</sub></p>
@@ -176,5 +164,5 @@ I am open to **junior Machine Learning Engineering and AI Engineering roles**, r
 - [Email](mailto:vallemilton@gmail.com)
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563EB,100:0F172A&amp;height=80&amp;section=footer" alt="" width="100%" />
+  <img src="./assets/modern-ai-footer.svg" alt="" width="100%" />
 </div>
