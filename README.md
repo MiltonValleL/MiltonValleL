@@ -9,6 +9,8 @@
   <a href="mailto:vallemilton@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </div>
 
+<br>
+
 ## About Me
 
 I am an Electrical Engineer with **13 years of professional experience in power systems and electrical protection**, now building my career in **Machine Learning Engineering and AI Engineering**.
@@ -16,6 +18,8 @@ I am an Electrical Engineer with **13 years of professional experience in power 
 My background in analyzing faults, evaluating system behavior, and solving complex engineering problems shapes how I approach data-driven solutions: with analytical rigor, systematic experimentation, and clear technical documentation.
 
 I am developing expertise in predictive modeling, deep learning, LLM-powered applications, and intelligent automation. My goal is to build reliable, reproducible, and maintainable systems that address real-world problems across industries.
+
+<br>
 
 ## Featured Projects
 
@@ -35,6 +39,7 @@ The XGBoost model reports an MAE of 0.0483 s. These are experimental results fro
 
 `Python` · `Pandas` · `Scikit-learn` · `XGBoost` · `PyTorch`
 
+
 ### [Regression & Forecasting](https://github.com/MiltonValleL/regression-and-forecasting)
 
 A learning-oriented repository focused on regression, forecasting, statistical foundations, and predictive modeling.
@@ -45,6 +50,8 @@ A collection of hands-on experiments and learning projects documenting my develo
 
 <!-- Add AI engineering projects here once a working implementation is publicly available.
      Suggested format: problem, approach, stack, evaluation, repository link. -->
+
+<br>
 
 ## Current Engineering Focus
 
@@ -57,6 +64,8 @@ A collection of hands-on experiments and learning projects documenting my develo
 | Reproducible ML pipelines and model deployment | Structured outputs, evaluation, and reliable AI workflows |
 
 These are my current development priorities, not a claim of production-level expertise in every area.
+
+<br>
 
 ## Technical Stack
 
@@ -95,6 +104,8 @@ These are my current development priorities, not a claim of production-level exp
 
 <!-- Add API providers, agent frameworks and MLOps tools only after practical use. -->
 
+<br>
+
 ## Engineering Principles
 
 My approach is guided by **Mastery over Calendar**: understanding the reasoning behind a method while learning through implementation, feedback, and iteration.
@@ -104,6 +115,8 @@ My approach is guided by **Mastery over Calendar**: understanding the reasoning 
 - **Reproducibility and maintainability:** aim for documented experiments, clear code, and consistent environments.
 - **Responsible engineering:** account for limitations, reliability, and the consequences of model and agent failures.
 
+<br>
+
 ## Education & Continuous Learning
 
 - **Electrical Engineering** — academic and professional foundation in electrical power systems.
@@ -111,9 +124,13 @@ My approach is guided by **Mastery over Calendar**: understanding the reasoning 
 - **Codecademy — Machine Learning Career Path** — supervised learning, unsupervised learning, and deep learning foundations.
 - **Current studies** — Google Advanced Data Analytics, AI Coder (Ed Donner), and n8n workflow automation.
 
+<br>
+
 ## Knowledge Sharing
 
 Through **[Data Science by Doing](https://youtube.com/@DataScienceByDoing)**, I share hands-on data science and machine learning tutorials in Spanish, with an emphasis on practical learning and clear explanations.
+
+<br>
 
 ## Local AI & ML Lab
 
@@ -124,6 +141,8 @@ My local development environment supports GPU-accelerated experimentation and co
 | Ubuntu 24.04 LTS · Docker | AMD Ryzen 7 9800X3D |
 | NVIDIA RTX 5070 Ti · 16 GB VRAM | 96 GB RAM · 6 TB NVMe storage |
 
+<br>
+
 ## GitHub Activity
 
 <!-- Optional third-party widgets. If a service is unavailable, remove its link or replace it with a locally generated SVG. -->
@@ -133,6 +152,8 @@ My local development environment supports GPU-accelerated experimentation and co
 </div>
 
 <p align="center"><sub>Activity metrics reflect GitHub contributions, not engineering proficiency.</sub></p>
+
+<br>
 
 ## Let's Connect
 
