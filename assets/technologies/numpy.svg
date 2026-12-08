@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="75" height="32" viewBox="0 0 75 32" role="img" aria-label="NumPy"><rect x=".5" y=".5" width="74" height="31" rx="5" fill="#10244A" stroke="#2563FF"/><text x="37.5" y="20.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#00F0FF">NumPy</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="40" viewBox="0 0 112 40" role="img" aria-label="NumPy">
+  <title>NumPy</title>
+  <desc>Brand vector from Simple Icons (local font outline); brand-color treatment. Electric Blue Edition hybrid card.</desc>
+  <rect x="0.5" y="0.5" width="111" height="39" rx="7" fill="#102037" stroke="#24466A"/>
+  <circle cx="21" cy="20" r="14" fill="#F0F6FF"/>
+  <g transform="translate(9 8)"><path d="M301 844 516 956 315 1057 95 948 301 844ZM394 798 608 910 818 804 600 694 394 798ZM701 957 888 1056 1104 948 911 851 701 957ZM609 1003 795 1103 601 1200 409 1104 609 1003ZM879 383 643 265V0L879 118V383ZM643 359 879 476 878 738 643 621V359ZM960 423 1161 525V258L961 158L960 423ZM960 516 1161 618V879L960 779V516ZM560 3V621L402 701V356L190 806C188 809 183 813 175 818L39 888V279L180 203V521L374 149C377 141 382 133 387 124C397 109 406 98 415 92C427 85 455 68 498 41L560 3Z" transform="translate(2.0000 22.0000) scale(0.016667 -0.016667)" fill="#4D77CF"/></g>
+  <text x="43" y="25.3" fill="#F0F6FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400">NumPy</text>
+</svg>

@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="53" height="32" viewBox="0 0 53 32" role="img" aria-label="SQL"><rect x=".5" y=".5" width="52" height="31" rx="5" fill="#10244A" stroke="#2563FF"/><text x="26.5" y="20.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#00F0FF">SQL</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="40" viewBox="0 0 88 40" role="img" aria-label="SQL">
+  <title>SQL</title>
+  <desc>Custom pictogram, not an official brand logo. Electric Blue Edition hybrid card.</desc>
+  <rect x="0.5" y="0.5" width="87" height="39" rx="7" fill="#102037" stroke="#24466A"/>
+  <circle cx="21" cy="20" r="14" fill="#F0F6FF"/>
+  <g transform="translate(9 8)"><g fill="none" stroke="#087E9A" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0"/></g></g>
+  <text x="43" y="25.3" fill="#F0F6FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400">SQL</text>
+</svg>

@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="85" height="32" viewBox="0 0 85 32" role="img" aria-label="XGBoost"><rect x=".5" y=".5" width="84" height="31" rx="5" fill="#10244A" stroke="#2563FF"/><text x="42.5" y="20.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#00F0FF">XGBoost</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="40" viewBox="0 0 123 40" role="img" aria-label="XGBoost">
+  <title>XGBoost</title>
+  <desc>Custom pictogram, not an official brand logo. Electric Blue Edition hybrid card.</desc>
+  <rect x="0.5" y="0.5" width="122" height="39" rx="7" fill="#102037" stroke="#24466A"/>
+  <circle cx="21" cy="20" r="14" fill="#F0F6FF"/>
+  <g transform="translate(9 8)"><g stroke="#1679B2" stroke-width="1.5" fill="none"><path d="M12 5v4m0 0L6 14m6-5 6 5M6 14l-3 5m3-5 3 5m9-5-3 5m3-5 3 5"/><g fill="#1679B2"><circle cx="12" cy="4" r="2"/><circle cx="6" cy="14" r="1.8"/><circle cx="18" cy="14" r="1.8"/></g><g fill="#F39B39" stroke="none"><circle cx="3" cy="19" r="1.7"/><circle cx="9" cy="19" r="1.7"/><circle cx="15" cy="19" r="1.7"/><circle cx="21" cy="19" r="1.7"/></g></g></g>
+  <text x="43" y="25.3" fill="#F0F6FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400">XGBoost</text>
+</svg>

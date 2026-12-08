@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="83" height="32" viewBox="0 0 83 32" role="img" aria-label="Seaborn"><rect x=".5" y=".5" width="82" height="31" rx="5" fill="#10244A" stroke="#2563FF"/><text x="41.5" y="20.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#00F0FF">Seaborn</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="40" viewBox="0 0 121 40" role="img" aria-label="Seaborn">
+  <title>Seaborn</title>
+  <desc>Custom pictogram, not an official brand logo. Electric Blue Edition hybrid card.</desc>
+  <rect x="0.5" y="0.5" width="120" height="39" rx="7" fill="#102037" stroke="#24466A"/>
+  <circle cx="21" cy="20" r="14" fill="#F0F6FF"/>
+  <g transform="translate(9 8)"><g fill="none" stroke="#4470B1" stroke-width="1.65" stroke-linecap="round"><path d="M3 20V4M3 20h18" opacity=".6"/><path d="M4 16c3 0 4-12 8-12s5 12 9 12"/><path d="M4 18c5 0 6-8 10-8s4 8 7 8" stroke="#1D9C9D"/></g></g>
+  <text x="43" y="25.3" fill="#F0F6FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400">Seaborn</text>
+</svg>

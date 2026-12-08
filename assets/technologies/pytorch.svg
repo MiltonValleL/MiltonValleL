@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="79" height="32" viewBox="0 0 79 32" role="img" aria-label="PyTorch"><rect x=".5" y=".5" width="78" height="31" rx="5" fill="#10244A" stroke="#2563FF"/><text x="39.5" y="20.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#00F0FF">PyTorch</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="40" viewBox="0 0 116 40" role="img" aria-label="PyTorch">
+  <title>PyTorch</title>
+  <desc>Brand vector from Simple Icons (local font outline); brand-color treatment. Electric Blue Edition hybrid card.</desc>
+  <rect x="0.5" y="0.5" width="115" height="39" rx="7" fill="#102037" stroke="#24466A"/>
+  <circle cx="21" cy="20" r="14" fill="#F0F6FF"/>
+  <g transform="translate(9 8)"><path d="M600 1026V1200L248 847C201 801 164 748 139 687C114 626 101 563 101 497C101 431 114 368 139 307C164 246 200 193 247 146C294 99 347 63 408 38C469 13 532 0 598 0C664 0 727 13 788 38C849 63 902 99 949 146C998 194 1035 249 1061 311C1086 371 1098 433 1099 498C1099 563 1087 625 1063 685C1038 746 1001 800 953 847L866 760C913 713 946 656 963 591C979 528 979 465 963 402C946 337 913 281 866 234C818 186 762 154 697 137C634 120 571 120 508 137C443 154 386 186 339 234C291 281 259 337 242 402C225 465 225 528 242 591C259 656 291 713 339 760L571 993L600 1026ZM779 1005C760 1005 745 999 732 986C719 973 712 957 712 939C712 920 719 904 732 892C745 879 760 872 779 872C797 872 812 878 826 892C839 905 845 920 845 939C845 957 838 973 826 986C813 999 797 1005 779 1005Z" transform="translate(2.0000 22.0000) scale(0.016667 -0.016667)" fill="#EE4C2C"/></g>
+  <text x="43" y="25.3" fill="#F0F6FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400">PyTorch</text>
+</svg>
