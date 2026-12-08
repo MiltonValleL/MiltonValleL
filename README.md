@@ -147,8 +147,20 @@ My local development environment supports GPU-accelerated experimentation and co
 
 <!-- Optional third-party widgets. If a service is unavailable, remove its link or replace it with a locally generated SVG. -->
 <div align="center">
-  <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=MiltonValleL&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0F172A&amp;title_color=60A5FA&amp;text_color=E2E8F0&amp;icon_color=22D3EE" alt="GitHub public repository statistics" width="48%" /></a>
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=MiltonValleL&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0F172A" alt="GitHub contribution streak statistics" width="48%" /></a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=MiltonValleL&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0F172A&amp;title_color=60A5FA&amp;text_color=E2E8F0&amp;icon_color=22D3EE&amp;custom_title=Milton%20Valle%20Lora%27s%20GitHub%20Stats"
+      alt="GitHub public repository statistics"
+      width="48%"
+    />
+  </a>
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img
+      src="https://streak-stats.demolab.com?user=MiltonValleL&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0F172A"
+      alt="GitHub contribution streak statistics"
+      width="48%"
+    />
+  </a>
 </div>
 
 <p align="center"><sub>Activity metrics reflect GitHub contributions, not engineering proficiency.</sub></p>
